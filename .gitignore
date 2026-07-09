@@ -1,0 +1,26 @@
+# Python virtual environment
+nids-env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data (large files - see data/README.md for how to obtain)
+data/raw/*.csv
+data/raw/*.zip
+
+# Processed data checkpoints (large - regenerate by running notebooks in order)
+data/processed/*.parquet
+
+# Trained model artifacts (large - regenerate via 02_modeling.ipynb)
+models/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables (if any API keys added later)
+.env
